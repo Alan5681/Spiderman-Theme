@@ -1,0 +1,48 @@
+/**
+ * @name Spiderman 2
+ * @version 8.0
+ * @description chill simple spiderman theme.
+ * @author Alan
+ * @invite PZdnCVD
+ * @source https://github.com/xcruxiex/themes
+ * @website https://betterdiscord.app/theme/Neutron
+ * @BDEditor Neutron
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Chewy:wght@100;300;400;500;700&display=swap');
+@import url('https://xcruxiex.github.io/themes/themes-cores/neutron8.css');
+@import url('https://discordstyles.github.io/RadialStatus/RadialStatus.css');
+
+:root {
+  --backgroundImage: url('https://i.pinimg.com/1200x/29/30/6f/29306ff529743459967ebbae4740c594.jpg');
+  --backgroundColor: #000000;
+  --backgroundSize: 100%;
+  --backgroundPosition: top left;
+  --backgroundRepeat: no-repeat;
+  --backgroundBlur: 7px;
+  --backgroundOpacity: 0.55;
+  --homeImage: url('https://i.pinimg.com/736x/86/b1/7c/86b17c2ed79341e30079342108584c23.jpg');
+  --homeImageSize: cover;
+  --themeColor1: #F44336;
+  --themeColor2: #2E62D4;
+  --customFont: Chewy;
+  --backgroundCode: rgba(0 0 0 /.5);
+  --backgroundName: rgba(0 0 0 /.5);
+  --rs-small-spacing: 2px;
+  --rs-medium-spacing: 2px;
+  --rs-large-spacing: 2px;
+  --rs-small-width: 2px;
+  --rs-medium-width: 2px;
+  --rs-large-width: 2px;
+  --rs-avatar-shape: 50%;
+  --rs-online-color: #43b581;
+  --rs-idle-color: #faa61a;
+  --rs-dnd-color: #f04747;
+  --rs-offline-color: #636b75;
+  --rs-streaming-color: #643da7;
+  --rs-phone-visible: block;
+}
+
+/* Any custom CSS below here */
+
+
